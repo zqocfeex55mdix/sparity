@@ -1,0 +1,19 @@
+{
+  "name": "sparity",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Newline-delimited event stream parser with filtering and counts.",
+  "author": "Maya Walker",
+  "license": "MIT",
+  "bin": {
+    "sparity": "./src/cli.ts"
+  },
+  "scripts": {
+    "start": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
